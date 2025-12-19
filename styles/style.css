@@ -1,0 +1,250 @@
+body{
+    margin: 0;
+    background-color: ghostwhite;
+}
+
+.navibar {
+    display:flex;
+    align-items: center;
+    background-color:burlywood;
+    padding: 15px 40px;
+    justify-content: space-between;
+
+
+
+}
+
+.navlinks{
+    list-style: none;
+    display:flex;
+    gap: 30px;
+    text-align: end;
+}
+.navlinks a{
+    text-decoration: none;
+    color:brown;
+    font-size: 15px;
+}
+
+.navlinks a:hover{
+    color: black;
+
+}
+
+
+.footer{
+    background-color: burlywood;
+    color: white;
+    text-align: center;
+    padding: 30px 0px;
+    width: 100%;
+    margin-top: 50px;
+    display: block;
+}
+
+.section{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.sectionhero{
+    padding: 60px 20px;
+    text-align: center;
+    background-color: burlywood;
+}
+
+
+.hero-section h1{
+    font-size: 50px;
+    color:#333;
+    margin-bottom: 10px;
+    font-display: block;
+}
+
+.degree{
+    font-size: 25px;
+    color: brown;
+    font-weight: bold;
+    margin-top: 0;
+}
+.desc{
+    font-size: 18px;
+    color: #777;
+    font-style: italic;
+}
+.about-section{
+
+    max-width: 100px;
+    padding: 20px;
+}
+
+.socials{
+    display: flex;
+
+}
+.socials a{
+    text-decoration: none;
+    font-weight: bold;
+    color: chocolate;
+
+}
+
+.socials a:hover{
+    color:darkred;
+
+}
+
+#about-me{
+    background-color: whitesmoke;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#about-me h2{
+    color: brown;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.aboutme-p{
+    text-align:center;
+    max-width: 700px;
+    margin: 0;
+    padding: 20px;
+    font-size: 18px;
+
+}
+#about {
+    border-top:2px solid grey;
+    border-bottom:2px solid grey;
+    background-color: whitesmoke;
+    padding: 60px 20px;
+    text-align: center;
+}
+#leadership {
+    background-color: white; 
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#leadership h2 {
+    color: brown;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+/* This styles the individual card */
+.card {
+    background-color: burlywood;
+    border: 3px solid #333; 
+    border-radius: 15px;         
+    padding: 25px;
+    max-width: 700px;            
+    margin: 20px auto;           
+    text-align: left;            
+}
+
+.card h3 {
+    color: brown;
+    margin-top: 0;
+}
+
+.org {
+    font-weight: bold;
+    color: black;
+    margin-bottom: 5px;
+}
+
+.date {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.card ul {
+    margin-left: 20px;
+    color: black;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: burlywood;
+    padding: 20px;
+    flex-wrap: wrap; /* Makes it work on mobile phones */
+}
+
+.skill-box {
+    background-color: whitesmoke; /* Light grey background */
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.cv-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: brown; 
+    color: beige;            
+    text-decoration: none;   /* Removes the underline */
+    border-radius: 5px;      // round corners
+    font-weight: bold;
+    border: 2px solid brown;
+    
+}
+
+.cv-button:hover {
+    background-color: transparent;
+    color: brown;          
+}
+
+.cv-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: brown;
+    color: beige;
+    text-decoration: none; 
+    border-radius: 8px;      
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s; /*when you hover on the buttoon      
+}
+
+.cv-button:hover {
+/* Changes color when mouse touches it */
+    color: black;
+}
+
+.profile-pic {
+    width: 250px;           
+    height: 250px;          
+    object-fit: cover;      
+    border-radius: 50%;     
+    border: 5px solid burlywood; 
+    margin: 20px auto;      
+    display: block;
+}
+
+/* Target your 'Send Message' button specifically */
+button {
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    
+    /* THE FIX: This creates space below the button */
+    margin-bottom: 20px; 
+    
+    display: block; /* Ensures it stays on its own line */
+    margin-left: auto; /* These two lines center the button */
+    margin-right: auto;
+}
+
+/
